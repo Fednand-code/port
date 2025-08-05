@@ -18,9 +18,9 @@ body {
 }
 
 nav {
-  background: #333;
+  background: red;
   padding: 10px 0;
-  text-align: center;
+  text-align: right;
 }
 
 nav a {
@@ -221,3 +221,4 @@ footer {
 .project a:hover {
   background-color: #0056b3;
 }
+title{color: #f7f7f7;}
